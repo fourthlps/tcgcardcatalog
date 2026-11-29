@@ -1,34 +1,34 @@
 {
- "last_updated": "2026-11-28T23:08:44.736287+00:00",
- "run_date": "2026-11-28",
- "status": "success",
+ "last_updated": "2026-11-29T23:32:22.092210+00:00",
+ "run_date": "2026-11-29",
+ "status": "partial",
  "api": {
   "source": "optcgapi.com",
-  "status": "ok",
-  "sets_fetched": 51,
-  "sets_failed": 0,
-  "total_cards": 4023,
-  "cards_with_price": 4023
+  "status": "partial",
+  "sets_fetched": 0,
+  "sets_failed": 51,
+  "total_cards": 0,
+  "cards_with_price": 0
  },
  "history": {
-  "status": "ok",
+  "status": "skipped",
   "days_collected": 147,
   "last_snapshot_date": "2026-11-28",
-  "sheets_append": "skipped_safety"
+  "sheets_append": "skipped"
  },
  "trends": {
-  "status": "ok",
+  "status": "no_baseline",
   "gainers_count": 0,
   "losers_count": 0,
-  "confidence": "high",
-  "baseline_date": "2026-11-28",
+  "confidence": "low",
+  "baseline_date": null,
   "days_between_snapshots": 0,
   "history_days_collected": 147
  },
  "jp": {
-  "attempted_run_id": "46200129726",
-  "attempted_at": "2026-11-28T23:17:17+00:00",
-  "workflow_run_id": "46200129726",
+  "attempted_run_id": "46323841886",
+  "attempted_at": "2026-11-29T23:56:34+00:00",
+  "workflow_run_id": "46323841886",
   "fetch_outcome": "success",
   "candidate_state": "ok",
   "promotion_state": "rejected",
@@ -36,7 +36,7 @@
    "1 set(s) failed"
   ],
   "attempted": {
-   "listings_seen": 3343,
+   "listings_seen": 3342,
    "matched": 2306,
    "refreshed": 2306
   },
