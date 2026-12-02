@@ -1,54 +1,18 @@
 {
-  "generated_at": "2026-12-01T08:12:04.881838+00:00",
-  "snapshot_date": "2026-12-01",
-  "baseline_date": "2026-11-28",
-  "days_between_snapshots": 3,
-  "history_days_collected": 148,
+  "generated_at": "2026-12-02T14:42:53.346934+00:00",
+  "snapshot_date": "2026-12-02",
+  "baseline_date": "2026-12-01",
+  "days_between_snapshots": 1,
+  "history_days_collected": 149,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1235,
-  "cards_with_trend": 331,
+  "cards_evaluated": 1236,
+  "cards_with_trend": 56,
   "trend_type": "gainers",
   "cards": [
-    {
-      "card_id": "OP01-001",
-      "card_image_id": "OP01-001_p1",
-      "card_name": "Roronoa Zoro (001) (Parallel)",
-      "set_code": "OP-01",
-      "rarity": "L",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP01-001_p1.jpg",
-      "today_price_usd": 664.28,
-      "baseline_price_usd": 621.28,
-      "price_change_usd": 43.0,
-      "price_change_percent": 6.92
-    },
-    {
-      "card_id": "EB02-035",
-      "card_image_id": "EB02-035",
-      "card_name": "Sanji & Pudding",
-      "set_code": "EB-02",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-035.jpg",
-      "today_price_usd": 36.65,
-      "baseline_price_usd": 17.79,
-      "price_change_usd": 18.86,
-      "price_change_percent": 106.01
-    },
-    {
-      "card_id": "EB02-035",
-      "card_image_id": "EB02-035_p1",
-      "card_name": "Sanji & Pudding (Alternate Art)",
-      "set_code": "EB-02",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-035_p1.jpg",
-      "today_price_usd": 69.27,
-      "baseline_price_usd": 52.62,
-      "price_change_usd": 16.65,
-      "price_change_percent": 31.64
-    },
     {
       "card_id": "OP01-016",
       "card_image_id": "OP01-016_p2",
@@ -56,10 +20,22 @@
       "set_code": "OP-05",
       "rarity": "R",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP01-016_p2.jpg",
-      "today_price_usd": 479.22,
-      "baseline_price_usd": 464.55,
-      "price_change_usd": 14.67,
-      "price_change_percent": 3.16
+      "today_price_usd": 506.55,
+      "baseline_price_usd": 479.22,
+      "price_change_usd": 27.33,
+      "price_change_percent": 5.7
+    },
+    {
+      "card_id": "ST26-005",
+      "card_image_id": "ST26-005_p1",
+      "card_name": "Monkey.D.Luffy (SP)",
+      "set_code": "OP15-EB04",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/ST26-005_p1.jpg",
+      "today_price_usd": 376.26,
+      "baseline_price_usd": 365.16,
+      "price_change_usd": 11.1,
+      "price_change_percent": 3.04
     },
     {
       "card_id": "PRB02-005",
@@ -68,10 +44,34 @@
       "set_code": "PRB-02",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/PRB02-005_p1.jpg",
-      "today_price_usd": 29.98,
-      "baseline_price_usd": 16.52,
-      "price_change_usd": 13.46,
-      "price_change_percent": 81.48
+      "today_price_usd": 36.13,
+      "baseline_price_usd": 29.98,
+      "price_change_usd": 6.15,
+      "price_change_percent": 20.51
+    },
+    {
+      "card_id": "OP01-078",
+      "card_image_id": "OP01-078_p1",
+      "card_name": "Boa Hancock (Parallel)",
+      "set_code": "OP-01",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP01-078_p1.jpg",
+      "today_price_usd": 85.85,
+      "baseline_price_usd": 80.73,
+      "price_change_usd": 5.12,
+      "price_change_percent": 6.34
+    },
+    {
+      "card_id": "EB02-035",
+      "card_image_id": "EB02-035_p1",
+      "card_name": "Sanji & Pudding (Alternate Art)",
+      "set_code": "EB-02",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-035_p1.jpg",
+      "today_price_usd": 74.26,
+      "baseline_price_usd": 69.27,
+      "price_change_usd": 4.99,
+      "price_change_percent": 7.2
     }
   ]
 }
