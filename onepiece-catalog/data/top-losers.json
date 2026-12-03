@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T14:42:53.346934+00:00",
-  "snapshot_date": "2026-12-02",
-  "baseline_date": "2026-12-01",
+  "generated_at": "2026-12-03T19:09:37.810027+00:00",
+  "snapshot_date": "2026-12-03",
+  "baseline_date": "2026-12-02",
   "days_between_snapshots": 1,
-  "history_days_collected": 149,
+  "history_days_collected": 150,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
   "cards_evaluated": 1236,
-  "cards_with_trend": 56,
+  "cards_with_trend": 6,
   "trend_type": "losers",
   "cards": [
     {
@@ -45,9 +45,9 @@
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
       "today_price_usd": 8.22,
-      "baseline_price_usd": 79.1,
-      "price_change_usd": -70.88,
-      "price_change_percent": -89.61
+      "baseline_price_usd": 76.54,
+      "price_change_usd": -68.32,
+      "price_change_percent": -89.26
     },
     {
       "card_id": "OP10-119",
@@ -57,21 +57,21 @@
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
       "today_price_usd": 17.69,
-      "baseline_price_usd": 84.12,
-      "price_change_usd": -66.43,
-      "price_change_percent": -78.97
+      "baseline_price_usd": 82.91,
+      "price_change_usd": -65.22,
+      "price_change_percent": -78.66
     },
     {
-      "card_id": "OP14-084",
-      "card_image_id": "OP14-084_p2",
-      "card_name": "Ms. All Sunday (SP)",
-      "set_code": "OP-16",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-084_p2_EZyGGKP.jpg",
-      "today_price_usd": 361.27,
-      "baseline_price_usd": 391.48,
-      "price_change_usd": -30.21,
-      "price_change_percent": -7.72
+      "card_id": "ST29-001",
+      "card_image_id": "ST29-001",
+      "card_name": "Monkey.D.Luffy (001)",
+      "set_code": "ST-29",
+      "rarity": "L",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/ST29-001_EZnknPV.jpg",
+      "today_price_usd": 2.29,
+      "baseline_price_usd": 24.0,
+      "price_change_usd": -21.71,
+      "price_change_percent": -90.46
     }
   ]
 }
