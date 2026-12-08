@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-05",
+ "run_date": "2026-12-08",
  "source": "yuyu-tei",
  "dry_run": false,
  "transport": "relay",
@@ -10,8 +10,8 @@
  "sets_failed": 0,
  "sets_missing_on_source": [],
  "throttle_stopped": false,
- "retries_total": 2,
- "runtime_seconds": 318.5,
+ "retries_total": 0,
+ "runtime_seconds": 310.9,
  "listings_seen": 3360,
  "matched": 2306,
  "matched_existing": 2306,
@@ -26,10 +26,10 @@
  "unmapped_total": 1054,
  "missing_cids": 0,
  "duplicate_cids": [],
- "big_moves": 5,
+ "big_moves": 0,
  "fx": {
-  "jpy_to_thb": 0.21146,
-  "source": "frankfurter 2026-12-05"
+  "jpy_to_thb": 0.21102,
+  "source": "frankfurter 2026-12-08"
  },
  "aborted": false,
  "abort_reason": null,
@@ -38,6 +38,6 @@
  "legacy_sweep": [],
  "observations_recorded": 0,
  "verified_violations": [],
- "run_id": "47583466860",
- "candidate_sha256": "2a05aba307275a995cefc6aec47cf127c752053d81a0f51205ffe930d64811fa"
+ "run_id": "47997965591",
+ "candidate_sha256": "1a536393ff4b0b24b1234a2f8c2c7d7c81125680f08c52e2ae0c19119aacf666"
 }
