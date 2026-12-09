@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T05:55:06.642022+00:00",
-  "snapshot_date": "2026-12-08",
-  "baseline_date": "2026-12-06",
-  "days_between_snapshots": 2,
-  "history_days_collected": 153,
+  "generated_at": "2026-12-09T03:04:31.034372+00:00",
+  "snapshot_date": "2026-12-09",
+  "baseline_date": "2026-12-08",
+  "days_between_snapshots": 1,
+  "history_days_collected": 154,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1194,
-  "cards_with_trend": 33,
+  "cards_evaluated": 1192,
+  "cards_with_trend": 36,
   "trend_type": "losers",
   "cards": [
     {
@@ -20,10 +20,10 @@
       "set_code": "PRB-02",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
-      "today_price_usd": 20.87,
+      "today_price_usd": 20.41,
       "baseline_price_usd": 428.12,
-      "price_change_usd": -407.25,
-      "price_change_percent": -95.13
+      "price_change_usd": -407.71,
+      "price_change_percent": -95.23
     },
     {
       "card_id": "OP05-091",
@@ -32,22 +32,10 @@
       "set_code": "OP-05",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP05-091_p1.jpg",
-      "today_price_usd": 9.08,
+      "today_price_usd": 8.84,
       "baseline_price_usd": 101.38,
-      "price_change_usd": -92.3,
-      "price_change_percent": -91.04
-    },
-    {
-      "card_id": "OP08-023",
-      "card_image_id": "OP08-023_p1",
-      "card_name": "Carrot (023) (Parallel)",
-      "set_code": "OP-08",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
-      "today_price_usd": 7.89,
-      "baseline_price_usd": 72.0,
-      "price_change_usd": -64.11,
-      "price_change_percent": -89.04
+      "price_change_usd": -92.54,
+      "price_change_percent": -91.28
     },
     {
       "card_id": "OP10-119",
@@ -56,22 +44,34 @@
       "set_code": "OP-10",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 17.69,
-      "baseline_price_usd": 79.63,
-      "price_change_usd": -61.94,
-      "price_change_percent": -77.78
+      "today_price_usd": 17.46,
+      "baseline_price_usd": 80.0,
+      "price_change_usd": -62.54,
+      "price_change_percent": -78.17
     },
     {
-      "card_id": "OP08-118",
-      "card_image_id": "OP08-118_p2",
-      "card_name": "Silvers Rayleigh (Parallel) (Manga)",
+      "card_id": "OP08-023",
+      "card_image_id": "OP08-023_p1",
+      "card_name": "Carrot (023) (Parallel)",
       "set_code": "OP-08",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-118_p2.jpg",
-      "today_price_usd": 468.73,
-      "baseline_price_usd": 504.1,
-      "price_change_usd": -35.37,
-      "price_change_percent": -7.02
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
+      "today_price_usd": 7.91,
+      "baseline_price_usd": 69.34,
+      "price_change_usd": -61.43,
+      "price_change_percent": -88.59
+    },
+    {
+      "card_id": "ST29-001",
+      "card_image_id": "ST29-001",
+      "card_name": "Monkey.D.Luffy (001)",
+      "set_code": "ST-29",
+      "rarity": "L",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/ST29-001_EZnknPV.jpg",
+      "today_price_usd": 1.4,
+      "baseline_price_usd": 17.3,
+      "price_change_usd": -15.9,
+      "price_change_percent": -91.91
     }
   ]
 }
