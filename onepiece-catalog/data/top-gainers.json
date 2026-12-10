@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-09T03:04:31.034372+00:00",
-  "snapshot_date": "2026-12-09",
-  "baseline_date": "2026-12-08",
+  "generated_at": "2026-12-10T07:15:06.017503+00:00",
+  "snapshot_date": "2026-12-10",
+  "baseline_date": "2026-12-09",
   "days_between_snapshots": 1,
-  "history_days_collected": 154,
+  "history_days_collected": 155,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
   "cards_evaluated": 1192,
-  "cards_with_trend": 36,
+  "cards_with_trend": 23,
   "trend_type": "gainers",
   "cards": [
     {
-      "card_id": "OP01-060",
-      "card_image_id": "OP01-060_p1",
-      "card_name": "Donquixote Doflamingo (060) (Parallel)",
-      "set_code": "OP-01",
-      "rarity": "L",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP01-060_p1.jpg",
-      "today_price_usd": 197.7,
-      "baseline_price_usd": 189.83,
-      "price_change_usd": 7.87,
-      "price_change_percent": 4.15
-    },
-    {
-      "card_id": "OP10-119",
-      "card_image_id": "OP10-119_p1",
-      "card_name": "Trafalgar Law - OP10-119 (SP)",
-      "set_code": "PRB-02",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1_sEtXfvx.jpg",
-      "today_price_usd": 82.83,
-      "baseline_price_usd": 80.0,
-      "price_change_usd": 2.83,
-      "price_change_percent": 3.54
-    },
-    {
-      "card_id": "EB02-035",
-      "card_image_id": "EB02-035",
-      "card_name": "Sanji & Pudding",
-      "set_code": "EB-02",
+      "card_id": "OP14-091",
+      "card_image_id": "OP14-091",
+      "card_name": "Mr.2.Bon.Kurei (Bentham)",
+      "set_code": "OP14-EB04",
       "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-035.jpg",
-      "today_price_usd": 31.91,
-      "baseline_price_usd": 29.96,
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-091_RLnYPiP.jpg",
+      "today_price_usd": 10.2,
+      "baseline_price_usd": 6.52,
+      "price_change_usd": 3.68,
+      "price_change_percent": 56.44
+    },
+    {
+      "card_id": "OP14-069",
+      "card_image_id": "OP14-069_p1",
+      "card_name": "Donquixote Doflamingo - OP14-069 (Alternate Art)",
+      "set_code": "OP14-EB04",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-069_p1_ueX6tig.jpg",
+      "today_price_usd": 15.55,
+      "baseline_price_usd": 13.6,
       "price_change_usd": 1.95,
-      "price_change_percent": 6.51
+      "price_change_percent": 14.34
+    },
+    {
+      "card_id": "OP14-120",
+      "card_image_id": "OP14-120_p1",
+      "card_name": "Crocodile - OP14-120 (Alternate Art)",
+      "set_code": "OP14-EB04",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-120_p1_JDoyJx2.jpg",
+      "today_price_usd": 54.07,
+      "baseline_price_usd": 52.29,
+      "price_change_usd": 1.78,
+      "price_change_percent": 3.4
     },
     {
       "card_id": "OP01-033",
@@ -60,18 +60,6 @@
       "baseline_price_usd": 1.98,
       "price_change_usd": 1.61,
       "price_change_percent": 81.31
-    },
-    {
-      "card_id": "OP14-040",
-      "card_image_id": "OP14-040_p1",
-      "card_name": "Jinbe - OP14-040 (Alternate Art)",
-      "set_code": "OP14-EB04",
-      "rarity": "L",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-040_p1_W5xIfK8.jpg",
-      "today_price_usd": 14.76,
-      "baseline_price_usd": 13.21,
-      "price_change_usd": 1.55,
-      "price_change_percent": 11.73
     }
   ]
 }
