@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-11T08:45:54.106697+00:00",
- "run_date": "2026-12-11",
+ "last_updated": "2026-12-12T08:59:48.193380+00:00",
+ "run_date": "2026-12-12",
  "status": "success",
  "api": {
   "source": "optcgapi.com",
@@ -12,8 +12,8 @@
  },
  "history": {
   "status": "ok",
-  "days_collected": 156,
-  "last_snapshot_date": "2026-12-11",
+  "days_collected": 157,
+  "last_snapshot_date": "2026-12-12",
   "sheets_append": "skipped_safety"
  },
  "trends": {
@@ -21,24 +21,24 @@
   "gainers_count": 5,
   "losers_count": 5,
   "confidence": "high",
-  "baseline_date": "2026-12-10",
+  "baseline_date": "2026-12-11",
   "days_between_snapshots": 1,
-  "history_days_collected": 156
+  "history_days_collected": 157
  },
  "jp": {
-  "attempted_run_id": "48747752880",
-  "attempted_at": "2026-12-11T09:00:29+00:00",
-  "workflow_run_id": "48747752880",
+  "attempted_run_id": "48955213767",
+  "attempted_at": "2026-12-12T09:07:56+00:00",
+  "workflow_run_id": "48955213767",
   "fetch_outcome": "success",
   "candidate_state": "ok",
   "promotion_state": "rejected",
   "rejection_reasons": [
-   "2 set(s) failed"
+   "3 set(s) failed"
   ],
   "attempted": {
-   "listings_seen": 3190,
-   "matched": 2179,
-   "refreshed": 2179
+   "listings_seen": 3015,
+   "matched": 2104,
+   "refreshed": 2104
   },
   "published": {
    "newest_jp_date": "2026-12-08",
