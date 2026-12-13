@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-12T08:59:48.193380+00:00",
-  "snapshot_date": "2026-12-12",
-  "baseline_date": "2026-12-11",
+  "generated_at": "2026-12-13T07:12:49.896156+00:00",
+  "snapshot_date": "2026-12-13",
+  "baseline_date": "2026-12-12",
   "days_between_snapshots": 1,
-  "history_days_collected": 157,
+  "history_days_collected": 158,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
   "cards_evaluated": 1191,
-  "cards_with_trend": 37,
+  "cards_with_trend": 10,
   "trend_type": "gainers",
   "cards": [
+    {
+      "card_id": "PRB02-003",
+      "card_image_id": "PRB02-003",
+      "card_name": "Lucky.Roux",
+      "set_code": "PRB-02",
+      "rarity": "R",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/PRB02-003.jpg",
+      "today_price_usd": 21.31,
+      "baseline_price_usd": 19.6,
+      "price_change_usd": 1.71,
+      "price_change_percent": 8.72
+    },
     {
       "card_id": "OP01-033",
       "card_image_id": "OP01-033_p5",
@@ -21,57 +33,21 @@
       "rarity": "UC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP01-033_p5_8AI2ZwU.jpg",
       "today_price_usd": 3.59,
-      "baseline_price_usd": 1.98,
-      "price_change_usd": 1.61,
-      "price_change_percent": 81.31
-    },
-    {
-      "card_id": "OP14-069",
-      "card_image_id": "OP14-069_p1",
-      "card_name": "Donquixote Doflamingo - OP14-069 (Alternate Art)",
-      "set_code": "OP14-EB04",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-069_p1_ueX6tig.jpg",
-      "today_price_usd": 17.93,
-      "baseline_price_usd": 16.33,
+      "baseline_price_usd": 1.99,
       "price_change_usd": 1.6,
-      "price_change_percent": 9.8
+      "price_change_percent": 80.4
     },
     {
-      "card_id": "OP16-119",
-      "card_image_id": "OP16-119",
-      "card_name": "Marshall.D.Teach (119)",
+      "card_id": "OP16-065",
+      "card_image_id": "OP16-065_p1",
+      "card_name": "Sakazuki (Alternate Art)",
       "set_code": "OP-16",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP16-119_48YgI3E.jpg",
-      "today_price_usd": 28.96,
-      "baseline_price_usd": 27.44,
-      "price_change_usd": 1.52,
-      "price_change_percent": 5.54
-    },
-    {
-      "card_id": "PRB02-003",
-      "card_image_id": "PRB02-003_p1",
-      "card_name": "Lucky.Roux (Alternate Art)",
-      "set_code": "PRB-02",
-      "rarity": "R",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/PRB02-003_p1.jpg",
-      "today_price_usd": 38.11,
-      "baseline_price_usd": 36.64,
-      "price_change_usd": 1.47,
-      "price_change_percent": 4.01
-    },
-    {
-      "card_id": "OP03-123",
-      "card_image_id": "OP03-123_p4",
-      "card_name": "Charlotte Katakuri (Alternate Art)",
-      "set_code": "PRB-01",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP03-123_p4.jpg",
-      "today_price_usd": 41.16,
-      "baseline_price_usd": 39.72,
-      "price_change_usd": 1.44,
-      "price_change_percent": 3.63
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP16-065_p1_WITXouO.jpg",
+      "today_price_usd": 11.9,
+      "baseline_price_usd": 10.77,
+      "price_change_usd": 1.13,
+      "price_change_percent": 10.49
     }
   ]
 }
