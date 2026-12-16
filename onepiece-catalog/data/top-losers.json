@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T13:35:11.210113+00:00",
-  "snapshot_date": "2026-12-15",
-  "baseline_date": "2026-12-13",
-  "days_between_snapshots": 2,
-  "history_days_collected": 159,
+  "generated_at": "2026-12-16T08:16:48.982355+00:00",
+  "snapshot_date": "2026-12-16",
+  "baseline_date": "2026-12-15",
+  "days_between_snapshots": 1,
+  "history_days_collected": 160,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1185,
-  "cards_with_trend": 71,
+  "cards_evaluated": 1186,
+  "cards_with_trend": 13,
   "trend_type": "losers",
   "cards": [
     {
@@ -21,9 +21,9 @@
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
       "today_price_usd": 17.93,
-      "baseline_price_usd": 422.33,
-      "price_change_usd": -404.4,
-      "price_change_percent": -95.75
+      "baseline_price_usd": 403.81,
+      "price_change_usd": -385.88,
+      "price_change_percent": -95.56
     },
     {
       "card_id": "OP05-091",
@@ -36,18 +36,6 @@
       "baseline_price_usd": 100.49,
       "price_change_usd": -92.14,
       "price_change_percent": -91.69
-    },
-    {
-      "card_id": "OP06-119",
-      "card_image_id": "OP06-119_p3",
-      "card_name": "Sanji - OP06-119 (Manga)",
-      "set_code": "PRB-02",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP06-119_p3.jpg",
-      "today_price_usd": 1917.8,
-      "baseline_price_usd": 1983.63,
-      "price_change_usd": -65.83,
-      "price_change_percent": -3.32
     },
     {
       "card_id": "OP10-119",
@@ -72,6 +60,18 @@
       "baseline_price_usd": 63.32,
       "price_change_usd": -55.84,
       "price_change_percent": -88.19
+    },
+    {
+      "card_id": "ST29-001",
+      "card_image_id": "ST29-001",
+      "card_name": "Monkey.D.Luffy (001)",
+      "set_code": "ST-29",
+      "rarity": "L",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/ST29-001_EZnknPV.jpg",
+      "today_price_usd": 1.4,
+      "baseline_price_usd": 17.04,
+      "price_change_usd": -15.64,
+      "price_change_percent": -91.78
     }
   ]
 }
