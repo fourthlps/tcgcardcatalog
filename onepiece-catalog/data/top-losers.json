@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T08:16:48.982355+00:00",
-  "snapshot_date": "2026-12-16",
-  "baseline_date": "2026-12-15",
+  "generated_at": "2026-12-17T21:38:32.135018+00:00",
+  "snapshot_date": "2026-12-17",
+  "baseline_date": "2026-12-16",
   "days_between_snapshots": 1,
-  "history_days_collected": 160,
+  "history_days_collected": 161,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1186,
-  "cards_with_trend": 13,
+  "cards_evaluated": 1181,
+  "cards_with_trend": 44,
   "trend_type": "losers",
   "cards": [
     {
@@ -20,10 +20,10 @@
       "set_code": "PRB-02",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
-      "today_price_usd": 17.93,
+      "today_price_usd": 17.83,
       "baseline_price_usd": 403.81,
-      "price_change_usd": -385.88,
-      "price_change_percent": -95.56
+      "price_change_usd": -385.98,
+      "price_change_percent": -95.58
     },
     {
       "card_id": "OP05-091",
@@ -44,10 +44,10 @@
       "set_code": "OP-10",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 17.11,
-      "baseline_price_usd": 82.35,
-      "price_change_usd": -65.24,
-      "price_change_percent": -79.22
+      "today_price_usd": 17.04,
+      "baseline_price_usd": 81.83,
+      "price_change_usd": -64.79,
+      "price_change_percent": -79.18
     },
     {
       "card_id": "OP08-023",
@@ -56,22 +56,22 @@
       "set_code": "OP-08",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
-      "today_price_usd": 7.48,
+      "today_price_usd": 7.22,
       "baseline_price_usd": 63.32,
-      "price_change_usd": -55.84,
-      "price_change_percent": -88.19
+      "price_change_usd": -56.1,
+      "price_change_percent": -88.6
     },
     {
-      "card_id": "ST29-001",
-      "card_image_id": "ST29-001",
-      "card_name": "Monkey.D.Luffy (001)",
-      "set_code": "ST-29",
-      "rarity": "L",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/ST29-001_EZnknPV.jpg",
-      "today_price_usd": 1.4,
-      "baseline_price_usd": 17.04,
-      "price_change_usd": -15.64,
-      "price_change_percent": -91.78
+      "card_id": "OP12-118",
+      "card_image_id": "OP12-118_p2",
+      "card_name": "Jewelry Bonney (118) (Manga)",
+      "set_code": "OP-12",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP12-118_p2_Xxs1TDY.jpg",
+      "today_price_usd": 633.48,
+      "baseline_price_usd": 665.19,
+      "price_change_usd": -31.71,
+      "price_change_percent": -4.77
     }
   ]
 }
