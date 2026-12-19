@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T21:27:08.954779+00:00",
-  "snapshot_date": "2026-12-18",
-  "baseline_date": "2026-12-17",
+  "generated_at": "2026-12-19T20:44:15.098216+00:00",
+  "snapshot_date": "2026-12-19",
+  "baseline_date": "2026-12-18",
   "days_between_snapshots": 1,
-  "history_days_collected": 162,
+  "history_days_collected": 163,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1184,
-  "cards_with_trend": 27,
+  "cards_evaluated": 1181,
+  "cards_with_trend": 30,
   "trend_type": "gainers",
   "cards": [
     {
@@ -20,34 +20,10 @@
       "set_code": "OP-13",
       "rarity": "L",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP13-003_p1_GrKKKHI.jpg",
-      "today_price_usd": 35.47,
-      "baseline_price_usd": 16.78,
-      "price_change_usd": 18.69,
-      "price_change_percent": 111.38
-    },
-    {
-      "card_id": "OP13-076",
-      "card_image_id": "OP13-076_p1",
-      "card_name": "Divine Departure (Alternate Art)",
-      "set_code": "OP-13",
-      "rarity": "R",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP13-076_p1_sBzOJ6b.jpg",
-      "today_price_usd": 52.43,
-      "baseline_price_usd": 42.56,
-      "price_change_usd": 9.87,
-      "price_change_percent": 23.19
-    },
-    {
-      "card_id": "OP13-065",
-      "card_image_id": "OP13-065_p1",
-      "card_name": "Shanks (065) (Alternate Art)",
-      "set_code": "OP-13",
-      "rarity": "R",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP13-065_p1_2rAgYMu.jpg",
-      "today_price_usd": 15.85,
-      "baseline_price_usd": 6.87,
-      "price_change_usd": 8.98,
-      "price_change_percent": 130.71
+      "today_price_usd": 41.14,
+      "baseline_price_usd": 35.47,
+      "price_change_usd": 5.67,
+      "price_change_percent": 15.99
     },
     {
       "card_id": "OP13-064",
@@ -56,22 +32,46 @@
       "set_code": "OP-13",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP13-064_p1_vix6oRm.jpg",
-      "today_price_usd": 14.0,
-      "baseline_price_usd": 10.96,
-      "price_change_usd": 3.04,
-      "price_change_percent": 27.74
+      "today_price_usd": 16.85,
+      "baseline_price_usd": 14.0,
+      "price_change_usd": 2.85,
+      "price_change_percent": 20.36
     },
     {
-      "card_id": "OP09-118",
-      "card_image_id": "OP09-118",
-      "card_name": "Gol.D.Roger",
-      "set_code": "OP-09",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP09-118.jpg",
-      "today_price_usd": 20.39,
-      "baseline_price_usd": 17.75,
-      "price_change_usd": 2.64,
-      "price_change_percent": 14.87
+      "card_id": "OP15-007",
+      "card_image_id": "OP15-007_p1",
+      "card_name": "Gin (Alternate Art)",
+      "set_code": "OP15-EB04",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP15-007_p1_3a0c7Wn.jpg",
+      "today_price_usd": 16.29,
+      "baseline_price_usd": 13.54,
+      "price_change_usd": 2.75,
+      "price_change_percent": 20.31
+    },
+    {
+      "card_id": "OP14-091",
+      "card_image_id": "OP14-091",
+      "card_name": "Mr.2.Bon.Kurei (Bentham)",
+      "set_code": "OP14-EB04",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP14-091_RLnYPiP.jpg",
+      "today_price_usd": 9.16,
+      "baseline_price_usd": 7.26,
+      "price_change_usd": 1.9,
+      "price_change_percent": 26.17
+    },
+    {
+      "card_id": "EB01-027",
+      "card_image_id": "EB01-027",
+      "card_name": "Mr. 1 (Daz.Bonez)",
+      "set_code": "EB-01",
+      "rarity": "R",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/EB01-027.jpg",
+      "today_price_usd": 18.74,
+      "baseline_price_usd": 16.88,
+      "price_change_usd": 1.86,
+      "price_change_percent": 11.02
     }
   ]
 }

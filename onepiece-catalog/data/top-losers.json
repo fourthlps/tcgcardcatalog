@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T21:27:08.954779+00:00",
-  "snapshot_date": "2026-12-18",
-  "baseline_date": "2026-12-17",
+  "generated_at": "2026-12-19T20:44:15.098216+00:00",
+  "snapshot_date": "2026-12-19",
+  "baseline_date": "2026-12-18",
   "days_between_snapshots": 1,
-  "history_days_collected": 162,
+  "history_days_collected": 163,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1184,
-  "cards_with_trend": 27,
+  "cards_evaluated": 1181,
+  "cards_with_trend": 30,
   "trend_type": "losers",
   "cards": [
     {
@@ -20,10 +20,22 @@
       "set_code": "PRB-02",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
-      "today_price_usd": 17.56,
+      "today_price_usd": 17.09,
       "baseline_price_usd": 399.62,
-      "price_change_usd": -382.06,
-      "price_change_percent": -95.61
+      "price_change_usd": -382.53,
+      "price_change_percent": -95.72
+    },
+    {
+      "card_id": "OP03-122",
+      "card_image_id": "OP03-122_p2",
+      "card_name": "Sogeking (Alternate Art) (Manga)",
+      "set_code": "OP-03",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP03-122_p2.jpg",
+      "today_price_usd": 730.04,
+      "baseline_price_usd": 914.48,
+      "price_change_usd": -184.44,
+      "price_change_percent": -20.17
     },
     {
       "card_id": "OP05-091",
@@ -32,34 +44,10 @@
       "set_code": "OP-05",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP05-091_p1.jpg",
-      "today_price_usd": 8.35,
+      "today_price_usd": 7.97,
       "baseline_price_usd": 98.21,
-      "price_change_usd": -89.86,
-      "price_change_percent": -91.5
-    },
-    {
-      "card_id": "OP10-119",
-      "card_image_id": "OP10-119_p1",
-      "card_name": "Trafalgar Law (119) (Parallel)",
-      "set_code": "OP-10",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 17.04,
-      "baseline_price_usd": 80.59,
-      "price_change_usd": -63.55,
-      "price_change_percent": -78.86
-    },
-    {
-      "card_id": "OP08-023",
-      "card_image_id": "OP08-023_p1",
-      "card_name": "Carrot (023) (Parallel)",
-      "set_code": "OP-08",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
-      "today_price_usd": 7.22,
-      "baseline_price_usd": 57.63,
-      "price_change_usd": -50.41,
-      "price_change_percent": -87.47
+      "price_change_usd": -90.24,
+      "price_change_percent": -91.88
     },
     {
       "card_id": "EB02-010",
@@ -68,10 +56,22 @@
       "set_code": "EB-02",
       "rarity": "L",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-010_p1.jpg",
-      "today_price_usd": 1018.86,
-      "baseline_price_usd": 1060.95,
-      "price_change_usd": -42.09,
-      "price_change_percent": -3.97
+      "today_price_usd": 932.06,
+      "baseline_price_usd": 1018.86,
+      "price_change_usd": -86.8,
+      "price_change_percent": -8.52
+    },
+    {
+      "card_id": "OP10-119",
+      "card_image_id": "OP10-119_p1",
+      "card_name": "Trafalgar Law (119) (Parallel)",
+      "set_code": "OP-10",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
+      "today_price_usd": 16.99,
+      "baseline_price_usd": 80.03,
+      "price_change_usd": -63.04,
+      "price_change_percent": -78.77
     }
   ]
 }
