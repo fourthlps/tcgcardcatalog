@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-21T23:55:44.500467+00:00",
-  "snapshot_date": "2026-12-21",
-  "baseline_date": "2026-12-20",
+  "generated_at": "2026-12-22T22:38:53.808194+00:00",
+  "snapshot_date": "2026-12-22",
+  "baseline_date": "2026-12-21",
   "days_between_snapshots": 1,
-  "history_days_collected": 165,
+  "history_days_collected": 166,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1176,
-  "cards_with_trend": 33,
+  "cards_evaluated": 1180,
+  "cards_with_trend": 17,
   "trend_type": "losers",
   "cards": [
+    {
+      "card_id": "OP09-119",
+      "card_image_id": "OP09-119_p2",
+      "card_name": "Monkey.D.Luffy (119) (Manga)",
+      "set_code": "OP-09",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP09-119_p2.jpg",
+      "today_price_usd": 1940.0,
+      "baseline_price_usd": 2699.0,
+      "price_change_usd": -759.0,
+      "price_change_percent": -28.12
+    },
     {
       "card_id": "EB02-061",
       "card_image_id": "EB02-061_r1",
@@ -20,10 +32,10 @@
       "set_code": "PRB-02",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
-      "today_price_usd": 16.97,
-      "baseline_price_usd": 395.82,
-      "price_change_usd": -378.85,
-      "price_change_percent": -95.71
+      "today_price_usd": 17.13,
+      "baseline_price_usd": 392.38,
+      "price_change_usd": -375.25,
+      "price_change_percent": -95.63
     },
     {
       "card_id": "OP05-091",
@@ -44,22 +56,10 @@
       "set_code": "OP-10",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 16.93,
+      "today_price_usd": 16.91,
       "baseline_price_usd": 80.03,
-      "price_change_usd": -63.1,
-      "price_change_percent": -78.85
-    },
-    {
-      "card_id": "EB03-026",
-      "card_image_id": "EB03-026_p2",
-      "card_name": "Boa Hancock (SP)",
-      "set_code": "EB-03",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/EB03-026_p2_slw9xMj.jpg",
-      "today_price_usd": 1265.67,
-      "baseline_price_usd": 1323.99,
-      "price_change_usd": -58.32,
-      "price_change_percent": -4.4
+      "price_change_usd": -63.12,
+      "price_change_percent": -78.87
     },
     {
       "card_id": "OP08-023",
