@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T20:56:35.508686+00:00",
-  "snapshot_date": "2026-12-20",
-  "baseline_date": "2026-12-19",
+  "generated_at": "2026-12-21T23:55:44.500467+00:00",
+  "snapshot_date": "2026-12-21",
+  "baseline_date": "2026-12-20",
   "days_between_snapshots": 1,
-  "history_days_collected": 164,
+  "history_days_collected": 165,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1180,
-  "cards_with_trend": 22,
+  "cards_evaluated": 1176,
+  "cards_with_trend": 33,
   "trend_type": "losers",
   "cards": [
     {
@@ -32,10 +32,10 @@
       "set_code": "OP-05",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP05-091_p1.jpg",
-      "today_price_usd": 7.88,
+      "today_price_usd": 7.58,
       "baseline_price_usd": 95.73,
-      "price_change_usd": -87.85,
-      "price_change_percent": -91.77
+      "price_change_usd": -88.15,
+      "price_change_percent": -92.08
     },
     {
       "card_id": "OP10-119",
@@ -44,10 +44,22 @@
       "set_code": "OP-10",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 16.96,
+      "today_price_usd": 16.93,
       "baseline_price_usd": 80.03,
-      "price_change_usd": -63.07,
-      "price_change_percent": -78.81
+      "price_change_usd": -63.1,
+      "price_change_percent": -78.85
+    },
+    {
+      "card_id": "EB03-026",
+      "card_image_id": "EB03-026_p2",
+      "card_name": "Boa Hancock (SP)",
+      "set_code": "EB-03",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/EB03-026_p2_slw9xMj.jpg",
+      "today_price_usd": 1265.67,
+      "baseline_price_usd": 1323.99,
+      "price_change_usd": -58.32,
+      "price_change_percent": -4.4
     },
     {
       "card_id": "OP08-023",
@@ -56,22 +68,10 @@
       "set_code": "OP-08",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
-      "today_price_usd": 6.97,
+      "today_price_usd": 6.78,
       "baseline_price_usd": 57.63,
-      "price_change_usd": -50.66,
-      "price_change_percent": -87.91
-    },
-    {
-      "card_id": "OP13-120",
-      "card_image_id": "OP13-120_p2",
-      "card_name": "Sabo (120) (Super Alternate Art)",
-      "set_code": "OP-13",
-      "rarity": "SEC",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP13-120_p2.jpg",
-      "today_price_usd": 665.9,
-      "baseline_price_usd": 698.85,
-      "price_change_usd": -32.95,
-      "price_change_percent": -4.71
+      "price_change_usd": -50.85,
+      "price_change_percent": -88.24
     }
   ]
 }
