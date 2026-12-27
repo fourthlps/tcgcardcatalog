@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-26T21:14:14.314064+00:00",
-  "snapshot_date": "2026-12-26",
-  "baseline_date": "2026-12-25",
+  "generated_at": "2026-12-27T21:43:08.978996+00:00",
+  "snapshot_date": "2026-12-27",
+  "baseline_date": "2026-12-26",
   "days_between_snapshots": 1,
-  "history_days_collected": 170,
+  "history_days_collected": 171,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1179,
-  "cards_with_trend": 25,
+  "cards_evaluated": 1180,
+  "cards_with_trend": 30,
   "trend_type": "gainers",
   "cards": [
+    {
+      "card_id": "OP16-060",
+      "card_image_id": "OP16-060_p1",
+      "card_name": "Sengoku (060) (Alternate Art)",
+      "set_code": "OP-16",
+      "rarity": "L",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP16-060_p1_p1nmfF3.jpg",
+      "today_price_usd": 14.09,
+      "baseline_price_usd": 8.83,
+      "price_change_usd": 5.26,
+      "price_change_percent": 59.57
+    },
     {
       "card_id": "OP15-002",
       "card_image_id": "OP15-002_p1",
@@ -20,10 +32,10 @@
       "set_code": "OP15-EB04",
       "rarity": "L",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP15-002_p1_bm75Dds.jpg",
-      "today_price_usd": 26.83,
-      "baseline_price_usd": 22.68,
-      "price_change_usd": 4.15,
-      "price_change_percent": 18.3
+      "today_price_usd": 29.98,
+      "baseline_price_usd": 26.83,
+      "price_change_usd": 3.15,
+      "price_change_percent": 11.74
     },
     {
       "card_id": "OP15-046",
@@ -32,22 +44,10 @@
       "set_code": "OP15-EB04",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP15-046_p1_Zpqnbqv.jpg",
-      "today_price_usd": 15.97,
-      "baseline_price_usd": 11.93,
-      "price_change_usd": 4.04,
-      "price_change_percent": 33.86
-    },
-    {
-      "card_id": "OP15-053",
-      "card_image_id": "OP15-053_p1",
-      "card_name": "Rebecca (OP15-053) (Alternate Art)",
-      "set_code": "OP15-EB04",
-      "rarity": "SR",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP15-053_p1_psXmUbM.jpg",
-      "today_price_usd": 22.04,
-      "baseline_price_usd": 19.1,
-      "price_change_usd": 2.94,
-      "price_change_percent": 15.39
+      "today_price_usd": 18.99,
+      "baseline_price_usd": 15.97,
+      "price_change_usd": 3.02,
+      "price_change_percent": 18.91
     },
     {
       "card_id": "OP10-045",
@@ -56,22 +56,22 @@
       "set_code": "OP-16",
       "rarity": "R",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-045_p2_RGABvhV.jpg",
-      "today_price_usd": 39.66,
-      "baseline_price_usd": 37.97,
-      "price_change_usd": 1.69,
-      "price_change_percent": 4.45
+      "today_price_usd": 42.41,
+      "baseline_price_usd": 39.66,
+      "price_change_usd": 2.75,
+      "price_change_percent": 6.93
     },
     {
-      "card_id": "OP05-082",
-      "card_image_id": "OP05-082_p3",
-      "card_name": "Shirahoshi (OP05-082) (Full Art)",
-      "set_code": "PRB-01",
-      "rarity": "R",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP05-082_p3.jpg",
-      "today_price_usd": 38.06,
-      "baseline_price_usd": 36.43,
-      "price_change_usd": 1.63,
-      "price_change_percent": 4.47
+      "card_id": "OP16-065",
+      "card_image_id": "OP16-065_p1",
+      "card_name": "Sakazuki (Alternate Art)",
+      "set_code": "OP-16",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP16-065_p1_WITXouO.jpg",
+      "today_price_usd": 17.12,
+      "baseline_price_usd": 14.84,
+      "price_change_usd": 2.28,
+      "price_change_percent": 15.36
     }
   ]
 }
