@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-29T01:22:47.802314+00:00",
+ "last_updated": "2026-12-29T22:57:07.953850+00:00",
  "run_date": "2026-12-29",
  "status": "success",
  "api": {
@@ -18,17 +18,17 @@
  },
  "trends": {
   "status": "ok",
-  "gainers_count": 5,
-  "losers_count": 5,
+  "gainers_count": 0,
+  "losers_count": 0,
   "confidence": "high",
-  "baseline_date": "2026-12-27",
-  "days_between_snapshots": 2,
+  "baseline_date": "2026-12-29",
+  "days_between_snapshots": 0,
   "history_days_collected": 172
  },
  "jp": {
-  "attempted_run_id": "52424579821",
-  "attempted_at": "2026-12-29T01:30:57+00:00",
-  "workflow_run_id": "52424579821",
+  "attempted_run_id": "52632041213",
+  "attempted_at": "2026-12-29T23:05:02+00:00",
+  "workflow_run_id": "52632041213",
   "fetch_outcome": "success",
   "candidate_state": "ok",
   "promotion_state": "rejected",
@@ -36,9 +36,9 @@
    "1 set(s) failed"
   ],
   "attempted": {
-   "listings_seen": 3206,
-   "matched": 2171,
-   "refreshed": 2171
+   "listings_seen": 3351,
+   "matched": 2306,
+   "refreshed": 2306
   },
   "published": {
    "newest_jp_date": "2026-12-08",
