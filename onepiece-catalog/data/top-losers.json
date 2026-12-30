@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T01:22:47.802314+00:00",
-  "snapshot_date": "2026-12-29",
-  "baseline_date": "2026-12-27",
-  "days_between_snapshots": 2,
-  "history_days_collected": 172,
+  "generated_at": "2026-12-30T23:07:14.842718+00:00",
+  "snapshot_date": "2026-12-30",
+  "baseline_date": "2026-12-29",
+  "days_between_snapshots": 1,
+  "history_days_collected": 173,
   "period": "day_over_day",
   "confidence": "high",
   "source": "optcgapi.com",
   "currency": "USD",
   "game": "onepiece",
-  "cards_evaluated": 1183,
-  "cards_with_trend": 41,
+  "cards_evaluated": 1181,
+  "cards_with_trend": 48,
   "trend_type": "losers",
   "cards": [
     {
@@ -20,22 +20,22 @@
       "set_code": "PRB-02",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_r1_87VjsGa.jpg",
-      "today_price_usd": 15.35,
+      "today_price_usd": 14.39,
       "baseline_price_usd": 392.38,
-      "price_change_usd": -377.03,
-      "price_change_percent": -96.09
+      "price_change_usd": -377.99,
+      "price_change_percent": -96.33
     },
     {
-      "card_id": "OP05-067",
-      "card_image_id": "OP09-051_p2",
-      "card_name": "Buggy (051) (Manga)",
-      "set_code": "OP-09",
-      "rarity": "R",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/OP09-051_p2.jpg",
-      "today_price_usd": 1216.49,
-      "baseline_price_usd": 1374.25,
-      "price_change_usd": -157.76,
-      "price_change_percent": -11.48
+      "card_id": "EB02-061",
+      "card_image_id": "EB02-061_p2",
+      "card_name": "Monkey.D.Luffy (061) (Manga)",
+      "set_code": "EB-02",
+      "rarity": "SEC",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-061_p2.jpg",
+      "today_price_usd": 4308.31,
+      "baseline_price_usd": 4664.79,
+      "price_change_usd": -356.48,
+      "price_change_percent": -7.64
     },
     {
       "card_id": "OP05-091",
@@ -44,22 +44,10 @@
       "set_code": "OP-05",
       "rarity": "SR",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP05-091_p1.jpg",
-      "today_price_usd": 7.05,
+      "today_price_usd": 7.01,
       "baseline_price_usd": 93.25,
-      "price_change_usd": -86.2,
-      "price_change_percent": -92.44
-    },
-    {
-      "card_id": "EB02-010",
-      "card_image_id": "EB02-010_p1",
-      "card_name": "Monkey.D.Luffy (010) (Alternate Art)",
-      "set_code": "EB-02",
-      "rarity": "L",
-      "card_image": "https://optcgapi.com/media/static/Card_Images/EB02-010_p1.jpg",
-      "today_price_usd": 838.08,
-      "baseline_price_usd": 902.86,
-      "price_change_usd": -64.78,
-      "price_change_percent": -7.17
+      "price_change_usd": -86.24,
+      "price_change_percent": -92.48
     },
     {
       "card_id": "OP10-119",
@@ -68,10 +56,22 @@
       "set_code": "OP-10",
       "rarity": "SEC",
       "card_image": "https://optcgapi.com/media/static/Card_Images/OP10-119_p1.jpg",
-      "today_price_usd": 16.62,
-      "baseline_price_usd": 79.36,
-      "price_change_usd": -62.74,
-      "price_change_percent": -79.06
+      "today_price_usd": 16.63,
+      "baseline_price_usd": 78.02,
+      "price_change_usd": -61.39,
+      "price_change_percent": -78.68
+    },
+    {
+      "card_id": "OP08-023",
+      "card_image_id": "OP08-023_p1",
+      "card_name": "Carrot (023) (Parallel)",
+      "set_code": "OP-08",
+      "rarity": "SR",
+      "card_image": "https://optcgapi.com/media/static/Card_Images/OP08-023_p1.jpg",
+      "today_price_usd": 6.69,
+      "baseline_price_usd": 53.29,
+      "price_change_usd": -46.6,
+      "price_change_percent": -87.45
     }
   ]
 }
